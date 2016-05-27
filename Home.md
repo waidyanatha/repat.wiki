@@ -1,6 +1,6 @@
 # Humanitarian Reporting Patterns
 
-“a study of the reporting patterns after a major event”. People have an incentive to report early and to submit multiple reports since this will provide a better path to getting the help that they need. The delays to reporting may be used to infer additional patterns about the lack of access to power and telecommunication capabilities.
+"A study of the reporting patterns after a major event”. People have an incentive to report early and to submit multiple reports since this will provide a better path to getting the help that they need. The delays to reporting may be used to infer additional patterns about the lack of access to power and telecommunication capabilities.
 
 ## Objectives
 Key objectives in the order of importance. The use of humanitarian reports to:
