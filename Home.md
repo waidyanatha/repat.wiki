@@ -5,8 +5,8 @@
 ## Objectives
 Key objectives in the order of importance. The use of humanitarian reports to:
 
-1. Identify telecom availability (or disruption to telecoms)
-1. Find reporting trends and other utility in the reported datasets
+1. Identify telecom availability (or disruption to telecoms) for policy advocacy
+1. Find reporting trends and other utility in the reported datasets for decision support
 1. Develop algorithms for categorizing reports to support emergency managers  
 
 ## Partners
