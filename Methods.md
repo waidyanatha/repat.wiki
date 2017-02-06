@@ -1,13 +1,16 @@
 The section discusses the methods applied in the analytic and computational aspects
 
 # Twitter Data Pull
-We have been looking for ways to extract tweets which did not fall inside our primary dataset from HumaityRoad. Twitter API cannot be used in a straightforward sense to dig tweets older than a week (or 10 days) and there are extremely indirect ways to do that which would take as much time as doing it manually. Instead, what we could do is use a script to parse tweets that are searchable using the Twitter search from the web browswer. Using some specific keywords allows you to search tweet by location and timeframe. This allowed me to get about 33,0000 geotagged tweets from Nepal two weeks before and two weeks after the earthquake.
+We have been looking for ways to extract tweets which did not fall inside our primary dataset from HumanityRoad. Twitter API cannot be used in a straightforward sense to dig tweets older than a week (or 10 days). Instead, what can be done is to use a script to parse tweets that are searchable using the Twitter search from the web browser. By using specific keywords, one can narrow down time, location, and add other filters. This can be done by the following the link [here].(https://twitter.com/search-advanced?lang=en)
 
-You can try it yourself here: https://twitter.com/search-advanced?lang=en
+A script to download tweets in such a manner already exists and has been used to acquire data for our analysis and is made available by Jefferson Henrique over [here.](https://github.com/Jefferson-Henrique/GetOldTweets-python)
 
-This is a significantly larger subset than the 4000 Nepal geotagged tweets we extract from the database made available to us by HumanityRoad. In addition, we also have the before and after data now.
+Using this script allowed us to get roughly 33,0000 tweets geotagged in Nepal at a time interval that was around two weeks before and after the earthquake. This is a significantly larger subset than the 4000 Nepal geotagged tweets we extracted from the database made available to us by HumanityRoad. In addition, we also have obtained the data belonging to a timeframe earlier than the earthquake which was not the case.
 
-These tweets which I obtained were from about 3000 users. Recently, I have learnt that the tweets which are publicly searchable using Twitter may not be the complete set but they do constitute most of them. I also have a frequency table which shows that during the one month period, there is a spike on tweeting activity on the eve of the earthquake and it drops quite a lot thereafter. I cannot attach it to you right now because I am not in a place with good internet right now. 
+These tweets were obtained from about 3000 users. While this database may not have 100% of tweets that fall within parameters; sometimes not all tweets show up in search; this still would be the most comprehensive dataset we can obtain under our present capacity and limitations. 
+
+
+I also have a frequency table which shows that during the one month period, there is a spike on tweeting activity on the eve of the earthquake and it drops quite a lot thereafter. 
 
 Since this is still not a big enough sample size (users only occasionally tweet with geotagging on and the tweets captured are only the geotagged ones, we cannot confirm regular their tweeting activity ), we wanted to pull the timeline from each user we captured in our 33,000 database and gather how frequently they tweeted in general during that one month period and compare their tweeting activity before and after to get a more definitive account of the impact of the earthquake. We intended to use this to conduct further analysis. We could also run clustering on this database and see if the clusters look like the quakemap data.
 
