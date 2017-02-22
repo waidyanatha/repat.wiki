@@ -17,9 +17,11 @@ After downloading the files associated in GetOldTweets-python, do the following:
 This will download tweets around Kathmandu in a 400mile radius in the one month period around the earthquake.
 Next, we store this tweets in a Pandas database as follows
 
-T_id=[(i.id,i.permalink,i.username,i.text,i.date,i.retweets,i.favorites,i.mentions,i.hashtags,i.geo) for i in got3.manager.TweetManager.getTweets(tweetCriteria)]
-import pandas as pd
-df = pd.DataFrame(T_id,columns=['TweetId','permalink','Username','Text','Date','Retweets','Favorites','Mentions','Hashtags','Geo'])
+>T_id=[(i.id,i.permalink,i.username,i.text,i.date,i.retweets,i.favorites,i.mentions,i.hashtags,i.geo) for i in got3.manager.TweetManager.getTweets(tweetCriteria)]
+
+>import pandas as pd
+
+>df = pd.DataFrame(T_id,columns=['TweetId','permalink','Username','Text','Date','Retweets','Favorites','Mentions','Hashtags','Geo'])
 
 
 Using this script allowed us to get roughly 33,0000 tweets geotagged in Nepal at a time interval that was around two weeks before and after the earthquake. This is a significantly larger subset than the 4000 Nepal geotagged tweets we extracted from the database made available to us by HumanityRoad. In addition, we also have obtained the data belonging to a timeframe earlier than the earthquake which was not the case.
