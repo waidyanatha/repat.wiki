@@ -6,10 +6,10 @@ We have been looking for ways to extract tweets which did not fall inside our pr
 A script to download tweets in such a manner already exists and has been used to acquire data for our analysis and is made available by Jefferson Henrique over [here.](https://github.com/Jefferson-Henrique/GetOldTweets-python)
 
 After downloading the files associated in GetOldTweets-python, do the following:
-import sys
-sys.path.append('C:..../GetOldTweets-python-master') #add the downloaded directory 
-import got3 #import module for Python3
-tweetCriteria = got3.manager.TweetCriteria().setQuerySearch('near:"Kathmandu" within:400mi').setSince("2015-04-11").setUntil("2015-05-09")
+> import sys
+> sys.path.append('C:..../GetOldTweets-python-master') #add the downloaded directory 
+> import got3 #import module for Python3
+> tweetCriteria = got3.manager.TweetCriteria().setQuerySearch('near:"Kathmandu" within:400mi').setSince("2015-04-> 11").setUntil("2015-05-09")
 
 This will download tweets around Kathmandu in a 400mile radius in the one month period around the earthquake.
 Next, we store this tweets in a Pandas database as follows
