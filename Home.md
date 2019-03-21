@@ -9,6 +9,9 @@ Key objectives in the order of importance. The use of humanitarian reports to:
 1. Find reporting trends and other utility in the reported datasets for decision support
 1. Develop algorithms for categorizing reports to support emergency managers  
 
+## Methodology
+1. [Twitter data pull](https://github.com/waidyanatha/repat/wiki/Methods)
+
 ## Partners
 1. Humanity Road
 1. Kathmandu Living Labs
